@@ -47,17 +47,17 @@ src/main/java/com/joao/controlevagas
 │
 └── ControleVagasApplication.java
 ```
-Funcionalidades
+Funcionalidades:
 
-Criar uma nova vaga
+-Criar uma nova vaga
 
-Listar todas as vagas
+-Listar todas as vagas
 
-Buscar vaga por ID
+-Buscar vaga por ID
 
-Atualizar vaga existente
+-Atualizar vaga existente
 
-Deletar vaga
+-Deletar vaga
 
 Retorno de erro 404 para recursos inexistentes
 
