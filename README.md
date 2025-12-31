@@ -50,10 +50,15 @@ src/main/java/com/joao/controlevagas
 Funcionalidades
 
 Criar uma nova vaga
+
 Listar todas as vagas
+
 Buscar vaga por ID
+
 Atualizar vaga existente
+
 Deletar vaga
+
 Retorno de erro 404 para recursos inexistentes
 
 Endpoints da API
